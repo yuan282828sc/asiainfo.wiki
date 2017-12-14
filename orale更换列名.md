@@ -1,0 +1,5 @@
+  --ALTER TABLE CRM_LTE.MARKETING_POLICY_INFO ADD(TYPE VARCHAR2(8))  ; 
+ 
+  --ALTER TABLE CRM_LTE.MARKETING_POLICY_INFO modify(repository_type VARCHAR2(8))  ; 
+  
+  --alter table CRM_LTE.MARKETING_POLICY_INFO rename column OBJ_TYPE to   repository_type;
